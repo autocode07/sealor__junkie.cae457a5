@@ -9,10 +9,10 @@ import junkie
 
 class CoreContext:
     def __init__(self):
-        self.logger = logging.getLogger(junkie.__name__)
-
+        """TODO: Implement this function"""
         self._instances = {}
         self._factories = {}
+        self.logger = logging.getLogger(__name__)
 
     def add_instances(self, instances: Dict[str, object]):
         self._instances.update(instances)
